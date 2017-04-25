@@ -1,1 +1,1 @@
-![](https://www.dropbox.com/s/5qqdovxonikmzan/Screen%20Shot%202017-04-24%20at%2011.43.14%20PM.png?dl=0)
+![](https://c1.staticflickr.com/3/2826/34122755331_6c9d3c3cee_h.jpg)
