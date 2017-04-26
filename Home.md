@@ -1,5 +1,7 @@
 # Welcome to the Vega wiki!
 
+![](https://c1.staticflickr.com/3/2835/33889556190_31ff46c6fb_h.jpg)
+
 All info related to Vega Project will be documented here : 
 
 1. Stack
